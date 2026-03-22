@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги | Виктория Батьковна</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <h1>🎤 ВИКТОРИЯ БАТЬКОВНА</h1>
+            <p class="logo-subtitle">ведущий праздников</p>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="events.html">Мероприятия</a></li>
+                <li><a href="services.html" class="active">Услуги</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="page-header">
+        <div class="content">
+            <h1>Услуги и стоимость</h1>
+            <p>Выберите подходящий пакет или составьте свой</p>
+        </div>
+    </div>
+
+    <!-- ===== СЕКЦИЯ С ПАКЕТАМИ УСЛУГ ===== -->
+    <!-- Emmet: section.services-packages>.content>.packages-grid>.package*3>.package-header>h3+.package-price^^.package-features>ul>li*5^^.package-footer>.btn -->
+    <section class="services-packages">
+        <div class="content">
+            <h2 class="section-title">Пакеты услуг</h2>
+            <div class="packages-grid">
+                <!-- Пакет Базовый -->
+                <div class="package">
+                    <div class="package-header">
+                        <h3>Базовый</h3>
+                        <div class="package-price">25 000 ₽</div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li>✅ Ведение праздника до 4 часов</li>
+                            <li>✅ Индивидуальный сценарий</li>
+                            <li>✅ Конкурсная программа</li>
+                            <li>✅ Работа с микрофоном</li>
+                            <li>❌ Звуковое оборудование</li>
+                            <li>❌ Диджей</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="#" class="btn btn-small">Заказать</a>
+                    </div>
+                </div>
+                
+                <!-- Пакет Стандарт -->
+                <div class="package popular">
+                    <div class="package-badge">Хит сезона</div>
+                    <div class="package-header">
+                        <h3>Стандарт</h3>
+                        <div class="package-price">40 000 ₽</div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li>✅ Ведение праздника до 6 часов</li>
+                            <li>✅ Индивидуальный сценарий</li>
+                            <li>✅ Конкурсная программа</li>
+                            <li>✅ Работа с микрофоном</li>
+                            <li>✅ Звуковое оборудование</li>
+                            <li>✅ Диджей</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="#" class="btn btn-primary">Заказать</a>
+                    </div>
+                </div>
+                
+                <!-- Пакет Премиум -->
+                <div class="package">
+                    <div class="package-header">
+                        <h3>Премиум</h3>
+                        <div class="package-price">60 000 ₽</div>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <li>✅ Ведение праздника до 8 часов</li>
+                            <li>✅ Индивидуальный сценарий</li>
+                            <li>✅ Конкурсная программа</li>
+                            <li>✅ Работа с микрофоном</li>
+                            <li>✅ Звуковое оборудование</li>
+                            <li>✅ Диджей + свет</li>
+                            <li>✅ Помощь в организации</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="#" class="btn btn-small">Заказать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== СЕКЦИЯ С ДОПОЛНИТЕЛЬНЫМИ УСЛУГАМИ ===== -->
+    <!-- Emmet: section.extra-services>.content>h2.section-title+.extra-grid>.extra-item*6>h4+p+.extra-price -->
+    <section class="extra-services">
+        <div class="content">
+            <h2 class="section-title">Дополнительные услуги</h2>
+            <div class="extra-grid">
+                <div class="extra-item">
+                    <h4>Диджей</h4>
+                    <p>Профессиональное оборудование, подбор музыки</p>
+                    <div class="extra-price">от 10 000 ₽</div>
+                </div>
+                <div class="extra-item">
+                    <h4>Фотограф</h4>
+                    <p>Репортажная съемка, обработка фото</p>
+                    <div class="extra-price">от 8 000 ₽</div>
+                </div>
+                <div class="extra-item">
+                    <h4>Видеограф</h4>
+                    <p>Съемка и монтаж видео</p>
+                    <div class="extra-price">от 12 000 ₽</div>
+                </div>
+                <div class="extra-item">
+                    <h4>Караоке</h4>
+                    <p>Профессиональная караоке-система</p>
+                    <div class="extra-price">от 5 000 ₽</div>
+                </div>
+                <div class="extra-item">
+                    <h4>Шоу мыльных пузырей</h4>
+                    <p>Для детских праздников</p>
+                    <div class="extra-price">от 7 000 ₽</div>
+                </div>
+                <div class="extra-item">
+                    <h4>Сценарий на заказ</h4>
+                    <p>Разработка уникального сценария</p>
+                    <div class="extra-price">от 5 000 ₽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== СЕКЦИЯ С ВОПРОСАМИ ===== -->
+    <!-- Emmet: section.faq>.content>h2.section-title+.faq-grid>.faq-item*4>.faq-question+.faq-answer -->
+    <section class="faq">
+        <div class="content">
+            <h2 class="section-title">Частые вопросы</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">Как забронировать дату?</div>
+                    <div class="faq-answer">Оставьте заявку на сайте или позвоните. Я свяжусь с вами для обсуждения деталей. Для брони нужен аванс 30%.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Что входит в стоимость?</div>
+                    <div class="faq-answer">В базовую стоимость входит моя работа, сценарий и конкурсы. Звук и диджей — отдельно или в пакете "Стандарт".</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Работаете ли вы в других городах?</div>
+                    <div class="faq-answer">Да, возможен выезд. Стоимость поездки обсуждается отдельно.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Сколько длится подготовка?</div>
+                    <div class="faq-answer">Обычно мы начинаем подготовку за 2-4 недели до мероприятия.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <!-- такой же подвал -->
+    <div class="content">
+        <div class="footer__main">
+            <div class="footer__info">
+                <h4>🎤 Артемий Веселов</h4>
+                <p>Ведущий праздников и мероприятий</p>
+                <p>ИНН 1234567890</p>
+                <p>© 2025 Все права защищены</p>
+            </div>
+            <div class="footer__social">
+                <h4>Я в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">Instagram</a>
+                    <a href="#" class="social-icon">VK</a>
+                    <a href="#" class="social-icon">YouTube</a>
+                    <a href="#" class="social-icon">WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer__menu">
+                <h4>Навигация</h4>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="events.html">Мероприятия</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="footer__add">
+            <p>Информация на сайте носит ознакомительный характер.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
